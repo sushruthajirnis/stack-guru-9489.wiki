@@ -1,3 +1,5 @@
+[Django-heroku](https://github.com/heroku/heroku-django-template)
+
 # Heroku Django Starter Template
 
 An utterly fantastic project starter template for Django 2.0.
